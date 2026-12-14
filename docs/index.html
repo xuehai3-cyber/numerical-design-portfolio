@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-type="service" data-radius="soft" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数值策划作品集 · 桃源拆解与归园记数值体系</title>
+<meta name="description" content="游戏数值策划求职作品集：桃源深处有人家数值逆向拆解（16 张表），归园记从 0 到 1 的数值表、GDD 与可玩 Demo。">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta property="og:title" content="数值策划作品集 · 桃源拆解与归园记数值体系">
+<meta property="og:description" content="378 张真实订单逆向拆解一款商业手游；31 张数值表搭出一套完整体系，并做成可玩的 Godot Demo。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0f0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2368e2ad'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' font-family='sans-serif' font-weight='bold' fill='%2306130d'%3E%E6%95%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到正文</a>
+
+<nav class="nav glass" aria-label="主导航">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="数值作品集 回到页首"><span class="brand-mark" aria-hidden="true">数</span>数值作品集</a>
+    <div class="nav-links" id="nav-links">
+      <a href="#taoyuan">桃源拆解</a>
+      <a href="#guiyuanji">归园记</a>
+      <a href="#files">作品文件</a>
+      <a href="https://github.com/xuehai3-cyber/numerical-design-portfolio" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">菜单</button>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top" data-enter>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">数值策划 · 求职作品集</p>
+        <h1 class="enter e1">游戏数值策划<br>作品集</h1>
+        <p class="lede enter e2">378 张真实订单逆向拆解一款商业手游；31 张数值表搭出一套完整体系，并做成可玩的 Godot Demo。</p>
+        <div class="cta enter e3">
+          <a class="btn btn-primary" href="#taoyuan">看桃源拆解</a>
+          <a class="btn" href="#files">下载作品文件</a>
+        </div>
+      </div>
+
+      <div class="hero-visual glass flow spot enter e4" aria-label="桃源深处有人家作物定价两段式曲线图">
+        <div class="plate-head">
+          <span class="plate-title">桃源 · 作物定价两段式</span>
+          <code class="mono">ROUND(log₂ t)</code>
+        </div>
+        <svg viewBox="0 0 560 360" role="img" aria-label="桃源作物定价曲线：2 到 120 分钟服从对数定价 1 到 7 元，240 到 360 分钟线性定价 9 到 11 元，中间 8 元为空位">
+          <!-- 横向参考线 -->
+          <g stroke="rgba(234,241,236,0.07)" stroke-width="1">
+            <line x1="60" y1="300" x2="540" y2="300"/>
+            <line x1="60" y1="222" x2="540" y2="222"/>
+            <line x1="60" y1="144" x2="540" y2="144"/>
+            <line x1="60" y1="92" x2="540" y2="92"/>
+            <line x1="60" y1="40" x2="540" y2="40"/>
+          </g>
+          <!-- Y 轴标注 -->
+          <g fill="#9db2a5" font-size="11" font-family="monospace" text-anchor="end">
+            <text x="48" y="304">1 元</text>
+            <text x="48" y="226">4 元</text>
+            <text x="48" y="148">7 元</text>
+            <text x="48" y="96">9 元</text>
+            <text x="48" y="44">11 元</text>
+          </g>
+          <!-- 分段线 -->
+          <line x1="438.5" y1="40" x2="438.5" y2="300" stroke="rgba(104,226,173,0.25)" stroke-width="1" stroke-dasharray="4 5"/>
+          <!-- 对数段折线 -->
+          <polyline points="60,300 144.7,274 208.8,248 272.8,222 310.3,196 374.4,170 438.5,144"
+                    fill="none" stroke="#68e2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+          <!-- 线性段折线 -->
+          <polyline points="502.5,92 523.1,66 540,40"
+                    fill="none" stroke="#68e2ad" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+          <!-- 数据点 -->
+          <g fill="#68e2ad">
+            <circle cx="60" cy="300" r="4"/>
+            <circle cx="144.7" cy="274" r="4"/>
+            <circle cx="208.8" cy="248" r="4"/>
+            <circle cx="272.8" cy="222" r="4"/>
+            <circle cx="310.3" cy="196" r="4"/>
+            <circle cx="374.4" cy="170" r="4"/>
+            <circle cx="438.5" cy="144" r="4"/>
+            <circle cx="502.5" cy="92" r="4"/>
+            <circle cx="523.1" cy="66" r="4"/>
+            <circle cx="540" cy="40" r="4"/>
+          </g>
+          <!-- 8 元空洞 -->
+          <circle cx="502.5" cy="118" r="5.5" fill="none" stroke="#b9f6da" stroke-width="1.5" stroke-dasharray="3 3"/>
+          <text x="492" y="122" fill="#b9f6da" font-size="11" text-anchor="end">8 元空洞</text>
+          <!-- 段名 -->
+          <text x="72" y="262" fill="#68e2ad" font-size="12">对数段</text>
+          <text x="452" y="80" fill="#68e2ad" font-size="12" text-anchor="end">线性段</text>
+          <!-- 点名称 -->
+          <g fill="#c9d6cd" font-size="11">
+            <text x="62" y="290">小麦</text>
+            <text x="374" y="160" text-anchor="middle">辣椒</text>
+            <text x="438" y="134" text-anchor="middle">土豆</text>
+            <text x="498" y="82" text-anchor="end">苎麻</text>
+            <text x="540" y="30" text-anchor="end">南瓜</text>
+          </g>
+          <!-- X 轴标注 -->
+          <g fill="#7f9588" font-size="10.5" font-family="monospace">
+            <text x="60" y="322">2 分</text>
+            <text x="208.8" y="322" text-anchor="middle">10 分</text>
+            <text x="374.4" y="322" text-anchor="middle">60 分</text>
+            <text x="438.5" y="322" text-anchor="middle">120 分</text>
+            <text x="502.5" y="322" text-anchor="middle">240 分</text>
+            <text x="540" y="322" text-anchor="end">360 分</text>
+            <text x="60" y="344">时间（对数刻度）</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 桃源区块 -->
+  <section class="section" id="taoyuan">
+    <div class="wrap">
+      <h2>桃源数值逆向拆解</h2>
+      <p class="lead">《桃源深处有人家》是一款国风模拟经营手游。从 378 张真实订单与 3~21 级全程实测里，反推出定价、订单、成长、商业化四套公式。</p>
+
+      <div class="bento">
+        <article class="card glass flow spot findings">
+          <h3>五条核心结论</h3>
+          <ol class="findings-list">
+            <li>
+              <span class="f-num">01</span>
+              <div>
+                <h4>毛利等于时间费</h4>
+                <code class="formula">售价 = 成本 + 10 + 2×FLOOR(耗时/60)</code>
+                <p class="f-note">96 种加工配方零脱档；快工段为 4 + 2×FLOOR(耗时/10)。</p>
+              </div>
+            </li>
+            <li>
+              <span class="f-num">02</span>
+              <div>
+                <h4>订单公式逆向</h4>
+                <code class="formula">合计 = (3.5×Σ售价×数量 + 17.5×Σ作物数量) × (1+系数)</code>
+                <p class="f-note">378 张订单反推，等级系数随等级窄带趋平。</p>
+              </div>
+            </li>
+            <li>
+              <span class="f-num">03</span>
+              <div>
+                <h4>经验曲线两段式</h4>
+                <p class="f-note">几何段每级 ×1.28，12 级有 +76% 脉冲。</p>
+              </div>
+            </li>
+            <li>
+              <span class="f-num">04</span>
+              <div>
+                <h4>抽卡公示自洽</h4>
+                <p class="f-note">甲池实际 2.504% 对公示 2.5%，官方宁多勿少垫 0.004 个点。</p>
+              </div>
+            </li>
+            <li>
+              <span class="f-num">05</span>
+              <div>
+                <h4>方法论工具箱</h4>
+                <p class="f-note">MILP、夹逼、CV 联动、逐单验证、取整判别，每个结论可复算。</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+
+        <article class="card glass spot workbook">
+          <h3>数值拆解表</h3>
+          <p class="report-body">16 张表，按 7 个分区排好阅读顺序。</p>
+          <ul class="sheet-groups">
+            <li><span class="num">01-02</span><span class="grp">导览</span><span class="txt">总览仪表盘 · 亮点数字墙</span></li>
+            <li><span class="num">03-05</span><span class="grp">经济</span><span class="txt">生产链与成本 · 定价规律 · 三价对照</span></li>
+            <li><span class="num">06-08</span><span class="grp">回收</span><span class="txt">订单公式 · 订单样本库 · 切分模型</span></li>
+            <li><span class="num">09-11</span><span class="grp">成长</span><span class="txt">经验曲线 · 解锁节奏 · 设施负荷</span></li>
+            <li><span class="num">12-13</span><span class="grp">商业化</span><span class="txt">抽卡自洽 · 商店与付费</span></li>
+            <li><span class="num">14-15</span><span class="grp">方法论</span><span class="txt">方法论工具箱 · 模型迭代史</span></li>
+            <li><span class="num">16</span><span class="grp">附录</span><span class="txt">术语表</span></li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="assets/files/taoyuan-shuzhi-chaijie.xlsx" download="桃源深处有人家_数值拆解.xlsx">下载数值拆解表</a>
+          </div>
+        </article>
+
+        <article class="card glass spot report">
+          <h3>拆解报告</h3>
+          <p class="report-body">7 章正文，从生产定价到设计原则，每条结论附验算指引，Markdown 原文可下载。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="taoyuan-report.html">在线阅读报告</a>
+            <a class="btn" href="assets/files/taoyuan-report.md" download="桃源深处有人家_拆解报告.md">下载报告原文</a>
+          </div>
+        </article>
+
+        <article class="card glass spot stats">
+          <h3>数据地基</h3>
+          <div class="stat-grid">
+            <div><b class="big-num">378</b><span>张真实订单</span></div>
+            <div><b class="big-num">96</b><span>种加工配方</span></div>
+            <div><b class="big-num">116</b><span>种物品三价对照</span></div>
+            <div><b class="big-num">5</b><span>轮模型迭代</span></div>
+          </div>
+        </article>
+      </div>
+
+      <blockquote class="quote">模型可以带着悬案工作，但不能假装它不存在。</blockquote>
+    </div>
+  </section>
+
+  <!-- 归园记区块 -->
+  <section class="section" id="guiyuanji">
+    <div class="wrap">
+      <h2>归园记数值体系与可玩 Demo</h2>
+      <p class="lead">《归园记》是一款 Godot 4 像素模拟经营手游。31 张数值表是唯一事实源，游戏运行时直接读表，15 套自动化测试与 656 项表与代码对照全部一致。</p>
+
+      <div class="gy-grid">
+        <div class="shots">
+          <div class="shot glass spot">
+            <img src="assets/shots/gacha.png" width="720" height="1280" loading="lazy" alt="归园记游戏内抽卡界面截图，面板上写有抽卡概率公示：白 60%、蓝 29%、紫 9%、橙 2%">
+          </div>
+          <div class="shot glass spot">
+            <img src="assets/shots/quest.png" width="720" height="1280" loading="lazy" alt="归园记游戏内订单与主线任务界面截图，显示主线任务目标与奖励">
+          </div>
+        </div>
+
+        <div class="gy-cards">
+          <article class="card glass spot">
+            <div class="file-head">
+              <h3>归园记数值表 v0.8</h3>
+              <span class="badge">XLSX</span>
+            </div>
+            <p class="gy-desc">31 张表：经济循环、订单规则、市场贸易、天赋系统、成长解锁、采集钓鱼、探索、成就与主线。</p>
+            <ul class="chips">
+              <li>订单规则</li><li>市场贸易</li><li>天赋系统</li><li>成长解锁</li><li>采集钓鱼</li><li>探索</li><li>成就</li><li>主线任务</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载数值表</a>
+            </div>
+          </article>
+
+          <article class="card glass spot">
+            <div class="file-head">
+              <h3>玩法框架与数值体系 GDD v0.6.9</h3>
+              <span class="badge">DOCX</span>
+            </div>
+            <p class="gy-desc">设计首页、核心机制、经济循环与成长节奏的完整设计文档。</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 GDD 文档</a>
+              <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 GDD PDF</a>
+            </div>
+          </article>
+
+          <article class="card glass spot">
+            <div class="file-head">
+              <h3>可玩 Demo</h3>
+              <span class="badge">APK</span>
+            </div>
+            <p class="gy-desc">Godot 4.7 导出的安卓测试包，雷电模拟器可跑；含农场、订单、市场、抽卡、天赋、成就与主线。</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/xuehai3-cyber/numerical-design-portfolio/releases/download/v1.0.0/guiyuanji-debug.apk">下载 Android 测试包</a>
+            </div>
+            <p class="demo-note">Android · 109 MB · github release</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="stat-ribbon glass">
+        <div><b>31</b><span>张数值表</span></div>
+        <div><b>54</b><span>级成长</span></div>
+        <div><b>24</b><span>座建筑</span></div>
+        <div><b>33</b><span>道菜</span></div>
+        <div><b>290</b><span>个主线任务</span></div>
+        <div><b>32</b><span>项成就</span></div>
+        <div><b>160</b><span>层天赋</span></div>
+        <div><b>15</b><span>套自动化测试</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文件下载区块 -->
+  <section class="section" id="files">
+    <div class="wrap">
+      <h2>作品文件下载</h2>
+      <p class="lead">五份原始表格与文档，加一个 Android 测试包。直接下载就能打开验算。</p>
+
+      <div class="files">
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">XLSX</span>
+            <h3>桃源 · 数值拆解表</h3>
+          </div>
+          <p class="file-meta">16 张表：定价、订单、成长、商业化四个系统与方法论。</p>
+          <div class="file-foot">
+            <span class="size">117 KB</span>
+            <a class="btn" href="assets/files/taoyuan-shuzhi-chaijie.xlsx" download="桃源深处有人家_数值拆解.xlsx">下载 xlsx</a>
+          </div>
+        </article>
+
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">MD</span>
+            <h3>桃源 · 拆解报告</h3>
+          </div>
+          <p class="file-meta">7 章正文，全部结论与验算指引。</p>
+          <div class="file-foot">
+            <span class="size">16 KB</span>
+            <a class="btn" href="assets/files/taoyuan-report.md" download="桃源深处有人家_拆解报告.md">下载报告</a>
+          </div>
+        </article>
+
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">XLSX</span>
+            <h3>归园记 · 数值表 v0.8</h3>
+          </div>
+          <p class="file-meta">31 张表：从经济循环到天赋与成就。</p>
+          <div class="file-foot">
+            <span class="size">194 KB</span>
+            <a class="btn" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载 xlsx</a>
+          </div>
+        </article>
+
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">DOCX</span>
+            <h3>归园记 · GDD v0.6.9</h3>
+          </div>
+          <p class="file-meta">玩法框架与数值体系设计文档。</p>
+          <div class="file-foot">
+            <span class="size">498 KB</span>
+            <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 docx</a>
+          </div>
+        </article>
+
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">PDF</span>
+            <h3>归园记 · GDD PDF 版</h3>
+          </div>
+          <p class="file-meta">同一份设计文档的 PDF 版，便于直接预览。</p>
+          <div class="file-foot">
+            <span class="size">1.4 MB</span>
+            <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 pdf</a>
+          </div>
+        </article>
+
+        <article class="file glass spot">
+          <div class="file-head">
+            <span class="badge">APK</span>
+            <h3>归园记 · 可玩 Demo</h3>
+          </div>
+          <p class="file-meta">Godot 4 安卓测试包，雷电模拟器可跑。</p>
+          <div class="file-foot">
+            <span class="size">109 MB</span>
+            <a class="btn" href="https://github.com/xuehai3-cyber/numerical-design-portfolio/releases/download/v1.0.0/guiyuanji-debug.apk">下载 APK</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p>数值策划求职作品集 · 2026</p>
+    <p><a href="https://github.com/xuehai3-cyber/numerical-design-portfolio" target="_blank" rel="noopener">查看 GitHub 仓库</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
