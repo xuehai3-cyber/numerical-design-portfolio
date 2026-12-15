@@ -834,3 +834,5 @@ figure { margin: 0; }
   .formula-lines li { overflow-x: visible; }
   .formula-lines code { white-space: normal; overflow-wrap: anywhere; }
 }
+
+.sub-h { margin: 34px 0 14px; font-size: 20px; font-weight: 600; letter-spacing: 0.01em; color: var(--ink); }
