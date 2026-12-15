@@ -24,8 +24,9 @@
     <a class="brand" href="#top" aria-label="数值作品集 回到页首"><span class="brand-mark" aria-hidden="true">数</span>数值作品集</a>
     <div class="nav-links" id="nav-links">
       <a href="#taoyuan">桃源拆解</a>
+      <a href="#design">数值表与 GDD</a>
+      <a href="#formula">公式设计</a>
       <a href="#game">归园记 Demo</a>
-      <a href="#design">归园记数值表</a>
       <a href="#files">作品文件</a>
       <a href="https://github.com/xuehai3-cyber/numerical-design-portfolio" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -132,19 +133,19 @@
           <p>把一款运营中的商业手游当黑盒：从 378 张实测订单里，反推出它的定价、订单、成长和商业化公式。</p>
           <span class="about-go">看拆解 →</span>
         </a>
+        <a class="about-card glass spot" href="#design">
+          <h3>归园记 · 数值表、GDD 与公式设计</h3>
+          <p>31 张数值表、一份设计文档，以及毛利公式、订单公式、数值前后怎么连的几个例子。</p>
+          <span class="about-go">看数值设计 →</span>
+        </a>
         <a class="about-card glass spot" href="#game">
           <h3>归园记 · 可玩 Demo</h3>
-          <p>一款 Godot 4 像素模拟经营手游，31 张数值表驱动游戏里的每一个数字。截图、玩法与安装包在这里。</p>
+          <p>一款 Godot 4 像素模拟经营手游：截图、玩法说明与 Android 测试包。</p>
           <span class="about-go">看游戏 →</span>
-        </a>
-        <a class="about-card glass spot" href="#design">
-          <h3>归园记 · 数值表与 GDD</h3>
-          <p>31 张数值表和一份设计文档：每个数字的出处，以及为什么这么定。</p>
-          <span class="about-go">看数值表 →</span>
         </a>
       </div>
 
-      <p class="about-hint">第一次看？建议顺序：桃源拆解（看我怎么分析）→ 归园记 Demo（看我怎么设计）→ 数值表与 GDD（看细节）→ 作品文件（下载原件自己验算）。</p>
+      <p class="about-hint">第一次看？建议顺序：桃源拆解（看我怎么分析）→ 归园记数值表与公式（看我怎么设计）→ 归园记 Demo（看它真的在跑）→ 作品文件（下载原件自己验算）。</p>
     </div>
   </section>
 
@@ -287,6 +288,188 @@
     </div>
   </section>
 
+  <!-- 归园记 · 数值表与 GDD -->
+  <section class="section" id="design">
+    <div class="wrap">
+      <h2>归园记 · 数值表与 GDD</h2>
+      <p class="lead">游戏里每个数字的出处都在这里：31 张数值表定义经济循环、订单、市场、天赋、成长、探索、成就等全部规则；GDD 写明玩法框架与设计理由。</p>
+
+      <div class="design-grid">
+        <article class="card glass flow spot">
+          <div class="file-head">
+            <h3>归园记数值表 v0.8</h3>
+            <span class="badge">XLSX</span>
+          </div>
+          <p class="gy-desc">31 张表：从经济循环总表到行商，一张表管一个系统。</p>
+          <ul class="chips">
+            <li>00 经济循环总表</li>
+            <li>01 参数与公式</li>
+            <li>02 作物表</li>
+            <li>03 加工产物表</li>
+            <li>04 菜品表</li>
+            <li>05 仓库系统</li>
+            <li>06 订单规则</li>
+            <li>07 市场贸易</li>
+            <li>08 天赋系统</li>
+            <li>12 成长解锁</li>
+            <li>13 采集钓鱼</li>
+            <li>14 探索表</li>
+            <li>16 娱乐值体系</li>
+            <li>18 成就系统</li>
+            <li>19 经验产出</li>
+            <li>21 行商</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载数值表</a>
+          </div>
+        </article>
+
+        <article class="card glass flow spot">
+          <div class="file-head">
+            <h3>玩法框架与数值体系 GDD v0.6.9</h3>
+            <span class="badge">DOCX · PDF</span>
+          </div>
+          <p class="gy-desc">设计文档：玩法框架、核心机制、经济循环与成长节奏。解释数值表里的每个数字为什么这么定。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 GDD 文档</a>
+            <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 GDD PDF</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="stat-ribbon glass">
+        <div><b>31</b><span>张数值表</span></div>
+        <div><b>54</b><span>级成长</span></div>
+        <div><b>24</b><span>座建筑</span></div>
+        <div><b>33</b><span>道菜</span></div>
+        <div><b>290</b><span>个主线任务</span></div>
+        <div><b>32</b><span>项成就</span></div>
+        <div><b>160</b><span>层天赋</span></div>
+        <div><b>15</b><span>套自动化测试</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 归园记 · 数值怎么设计 -->
+  <section class="section" id="formula">
+    <div class="wrap">
+      <h2>归园记 · 数值设计的几个例子</h2>
+      <p class="lead">数值策划的活是：定公式、定曲线，再让每个数字前后对得上。下面挑了几处能直接看到「怎么设计」和「数值怎么连」的样本。</p>
+
+      <div class="fx-grid">
+        <article class="card glass flow spot fx-formulas">
+          <h3>三条毛利公式，同一把尺</h3>
+          <p class="gy-desc">每个物品的定价都是「原料成本 + 毛利」，毛利只看解锁等级和耗时；加工越深，系数越大。</p>
+          <div class="fx-rows">
+            <div class="fx-row">
+              <span class="fx-k">作物</span>
+              <code>ROUND(0.5×解锁等级 + 0.2×成熟分钟)</code>
+              <span class="fx-v">小麦 Lv1 · 2 分 → 1 铜</span>
+            </div>
+            <div class="fx-row">
+              <span class="fx-k">加工</span>
+              <code>ROUND(1×解锁等级 + 0.3×耗时分钟)</code>
+              <span class="fx-v">面粉 Lv2 · 5 分 → 4 铜</span>
+            </div>
+            <div class="fx-row">
+              <span class="fx-k">菜品</span>
+              <code>ROUND(2×解锁等级 + 2×烹饪分钟)</code>
+              <span class="fx-v">烧饼 Lv4 · 6 分 → 20 铜</span>
+            </div>
+            <div class="fx-row">
+              <span class="fx-k">种子价</span>
+              <code>ROUND(2×解锁等级 + 辅助系数×LN(成熟分钟))</code>
+              <span class="fx-v">小麦 → 4 铜</span>
+            </div>
+          </div>
+          <p class="gy-desc fx-foot">市价 = 原料成本 + 毛利。每过一道加工，就按花掉的时间再收一次加工费。</p>
+        </article>
+
+        <article class="card glass spot fx-chain-card">
+          <h3>一条链算给你看</h3>
+          <p class="gy-desc">从一颗小麦种子到一份烧饼，价格是一层层加上去的。</p>
+          <ol class="chain">
+            <li>
+              <div class="chain-head"><span class="chain-name">小麦</span><span class="chain-price">5 铜</span></div>
+              <p>种子 4 + 毛利 ROUND(0.5×Lv1 + 0.2×2分) = 1</p>
+            </li>
+            <li>
+              <div class="chain-head"><span class="chain-name">面粉</span><span class="chain-price">15 铜</span></div>
+              <p>小麦×2 成本 10 + 毛利 ROUND(1×Lv2 + 0.3×5分) = 4</p>
+            </li>
+            <li>
+              <div class="chain-head"><span class="chain-name">白糖</span><span class="chain-price">45 铜</span></div>
+              <p>甘蔗×2 成本 38 + 毛利 ROUND(1×Lv4 + 0.3×10分) = 7</p>
+            </li>
+            <li>
+              <div class="chain-head"><span class="chain-name">烧饼</span><span class="chain-price">80 铜</span></div>
+              <p>面粉 15 + 白糖 45 = 成本 60 + 毛利 ROUND(2×Lv4 + 2×6分) = 20</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="card glass spot fx-orders">
+          <h3>订单把价格接起来</h3>
+          <p class="gy-desc">订单要什么、要多少、给多少，全从市场价和等级算。</p>
+          <ul class="formula-lines">
+            <li><code>数量 = MIN(30, MAX(2, ROUND(R × M ÷ 市价)))</code></li>
+            <li><code>合计 = ROUND(市价×1.8，整五)</code></li>
+            <li><code>铜钱 = 合计×0.8，经验 = 合计−铜钱</code></li>
+          </ul>
+          <p class="gy-desc">M 锚：前期 90 / 中期 950 / 后期 1750；R 系数：前期 0.3 / 中期 0.6 / 后期 0.9（等差）。</p>
+          <p class="gy-desc">例：1 级小麦订单 → 数量 ROUND(0.3×90÷5) = 5 → 小麦×5 市场价 25 → 合计 45 → 铜钱 35，经验 10。</p>
+        </article>
+
+        <article class="card glass spot fx-calib">
+          <h3>一次校准：订单 M 锚</h3>
+          <p class="gy-desc">用一个 1 万单的模拟器给数值「量体温」，量出订单均价对不上设计锚，再一步步校准。</p>
+          <ol class="calib-list">
+            <li><b>发现</b><span>模拟 1 万单：前期 128 / 中期 642 / 后期 978，对锚 90/950/1750，中期欠 32%、后期欠 44%。</span></li>
+            <li><b>诊断</b><span>三步排除后定位：不是实装 bug，是锚出自旧规则模拟、规则定稿后锚没重跑。</span></li>
+            <li><b>实验</b><span>能动的杠杆只有作物占比系数 R；构成 15/45/40、K=1.8 是定稿项，不动。</span></li>
+            <li><b>定稿</b><span>R 分三段 0.3/0.6/0.9（等差），万单复跑 142 / 916 / 1657，缺口收进 5% 左右（由充值线兜底）。</span></li>
+            <li><b>挂账</b><span>产能压力、种子成本联动没验证完，登记编号跟踪，不假装解决。</span></li>
+          </ol>
+        </article>
+
+        <article class="card glass spot fx-growth">
+          <h3>成长与成本的曲线</h3>
+          <ul class="formula-list">
+            <li>
+              <b>升级经验</b>
+              <code>ROUND((0.1×等级² + 150×等级) × F, 0) × 5</code>
+              <span>F = 1 / 2 / 4：每 20 级翻一倍，Lv1 = 750</span>
+            </li>
+            <li>
+              <b>建筑基准价</b>
+              <code>ROUND(500×1.10^(解锁等级−1)/100)×100</code>
+              <span>石磨 Lv1 = 500 铜，糖坊 Lv2 = 600 铜</span>
+            </li>
+            <li>
+              <b>仓库扩建</b>
+              <code>仓廪券 3+⌊等级/2⌋ 张 + ROUND(1000×1.3^等级/100)×100 铜</code>
+              <span>容量 = 150 + 50×(等级−1)；Lv1 修缮 1000 铜，Lv2 起扩建 1700 铜 + 4 张券</span>
+            </li>
+            <li>
+              <b>地块解锁</b>
+              <code>ROUND(1500×1.4^(n−1)/100)×100</code>
+              <span>第 1 块免费，第 2 块 2100 铜</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card glass spot fx-loops">
+          <h3>三组闭环</h3>
+          <ul class="loops">
+            <li><b>体力闭环</b>种田 → 做菜 → 吃菜回体力</li>
+            <li><b>经济闭环</b>交订单 / 摆摊 → 铜钱 → 买种子、建建筑、升级 → 产量变大</li>
+            <li><b>进度闭环</b>抽卡 / 合成 → 娱乐值 → 过门槛 → 解锁双倍土地与高级建筑</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- 归园记 · 可玩 Demo -->
   <section class="section" id="game">
     <div class="wrap">
@@ -356,68 +539,6 @@
             <div><b class="big-num">290</b><span>个主线任务</span></div>
           </div>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 归园记 · 数值表与 GDD -->
-  <section class="section" id="design">
-    <div class="wrap">
-      <h2>归园记 · 数值表与 GDD</h2>
-      <p class="lead">游戏里每个数字的出处都在这里：31 张数值表定义经济循环、订单、市场、天赋、成长、探索、成就等全部规则；GDD 写明玩法框架与设计理由。</p>
-
-      <div class="design-grid">
-        <article class="card glass flow spot">
-          <div class="file-head">
-            <h3>归园记数值表 v0.8</h3>
-            <span class="badge">XLSX</span>
-          </div>
-          <p class="gy-desc">31 张表：从经济循环总表到行商，一张表管一个系统。</p>
-          <ul class="chips">
-            <li>00 经济循环总表</li>
-            <li>01 参数与公式</li>
-            <li>02 作物表</li>
-            <li>03 加工产物表</li>
-            <li>04 菜品表</li>
-            <li>05 仓库系统</li>
-            <li>06 订单规则</li>
-            <li>07 市场贸易</li>
-            <li>08 天赋系统</li>
-            <li>12 成长解锁</li>
-            <li>13 采集钓鱼</li>
-            <li>14 探索表</li>
-            <li>16 娱乐值体系</li>
-            <li>18 成就系统</li>
-            <li>19 经验产出</li>
-            <li>21 行商</li>
-          </ul>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载数值表</a>
-          </div>
-        </article>
-
-        <article class="card glass flow spot">
-          <div class="file-head">
-            <h3>玩法框架与数值体系 GDD v0.6.9</h3>
-            <span class="badge">DOCX · PDF</span>
-          </div>
-          <p class="gy-desc">设计文档：玩法框架、核心机制、经济循环与成长节奏。解释数值表里的每个数字为什么这么定。</p>
-          <div class="card-actions">
-            <a class="btn btn-primary" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 GDD 文档</a>
-            <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 GDD PDF</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="stat-ribbon glass">
-        <div><b>31</b><span>张数值表</span></div>
-        <div><b>54</b><span>级成长</span></div>
-        <div><b>24</b><span>座建筑</span></div>
-        <div><b>33</b><span>道菜</span></div>
-        <div><b>290</b><span>个主线任务</span></div>
-        <div><b>32</b><span>项成就</span></div>
-        <div><b>160</b><span>层天赋</span></div>
-        <div><b>15</b><span>套自动化测试</span></div>
       </div>
     </div>
   </section>
