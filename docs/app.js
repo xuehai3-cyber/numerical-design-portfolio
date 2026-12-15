@@ -1,13 +1,13 @@
 /* 数值策划作品集 · 交互层
    1) 页面聚光灯：指针位置写入 --mx/--my（rAF 节流）
    2) 卡片聚光灯：指针位置写入卡片的 --lx/--ly
-   3) 移动端导航开合 */
+   3) 移动端导航开合
+   4) 截图放大：点图弹层，Esc / 点背景 / 关闭按钮 关闭 */
 
 (function () {
   "use strict";
 
   var root = document.documentElement;
-  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 
   /* 1) 页面级聚光灯 */
@@ -58,5 +58,43 @@
         }
       });
     }
+  }
+
+  /* 4) 截图放大 */
+  var lightbox = document.getElementById("lightbox");
+  if (lightbox) {
+    var lbImg = document.getElementById("lightbox-img");
+    var lbClose = document.getElementById("lightbox-close");
+    var lastFocus = null;
+
+    function openLightbox(src, alt) {
+      lastFocus = document.activeElement;
+      lbImg.src = src;
+      lbImg.alt = alt || "";
+      lightbox.hidden = false;
+      document.body.classList.add("lb-open");
+      if (lbClose) lbClose.focus();
+    }
+    function closeLightbox() {
+      lightbox.hidden = true;
+      document.body.classList.remove("lb-open");
+      lbImg.src = "";
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    var btns = document.querySelectorAll(".shot-btn");
+    for (var j = 0; j < btns.length; j++) {
+      btns[j].addEventListener("click", function () {
+        var img = this.querySelector("img");
+        if (img) openLightbox(img.getAttribute("src"), img.getAttribute("alt"));
+      });
+    }
+    if (lbClose) lbClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !lightbox.hidden) closeLightbox();
+    });
   }
 })();

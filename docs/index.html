@@ -24,7 +24,8 @@
     <a class="brand" href="#top" aria-label="数值作品集 回到页首"><span class="brand-mark" aria-hidden="true">数</span>数值作品集</a>
     <div class="nav-links" id="nav-links">
       <a href="#taoyuan">桃源拆解</a>
-      <a href="#guiyuanji">归园记</a>
+      <a href="#game">归园记 Demo</a>
+      <a href="#design">归园记数值表</a>
       <a href="#files">作品文件</a>
       <a href="https://github.com/xuehai3-cyber/numerical-design-portfolio" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -119,11 +120,65 @@
     </div>
   </section>
 
+  <!-- 导览 -->
+  <section class="section section-tight" id="about">
+    <div class="wrap">
+      <h2>两份作品，一条主线</h2>
+      <p class="lead">主线只有一件事：把游戏里的数字算清楚。一份是把别人做好的游戏拆开看，一份是自己从 0 搭一套，再把数值做成能玩的游戏。</p>
+
+      <div class="about-grid">
+        <a class="about-card glass spot" href="#taoyuan">
+          <span class="about-num">01</span>
+          <h3>桃源深处有人家 · 数值逆向拆解</h3>
+          <p>把一款运营中的商业手游当黑盒：从 378 张实测订单里，反推出它的定价、订单、成长和商业化公式。</p>
+          <span class="about-go">看拆解 →</span>
+        </a>
+        <a class="about-card glass spot" href="#game">
+          <span class="about-num">02</span>
+          <h3>归园记 · 可玩 Demo</h3>
+          <p>一款 Godot 4 像素模拟经营手游，31 张数值表驱动游戏里的每一个数字。截图、玩法与安装包在这里。</p>
+          <span class="about-go">看游戏 →</span>
+        </a>
+        <a class="about-card glass spot" href="#design">
+          <span class="about-num">03</span>
+          <h3>归园记 · 数值表与 GDD</h3>
+          <p>31 张数值表和一份设计文档：每个数字的出处，以及为什么这么定。</p>
+          <span class="about-go">看数值表 →</span>
+        </a>
+      </div>
+
+      <p class="about-hint">第一次看？建议顺序：桃源拆解（看我怎么分析）→ 归园记 Demo（看我怎么设计）→ 数值表与 GDD（看细节）→ 作品文件（下载原件自己验算）。</p>
+    </div>
+  </section>
+
   <!-- 桃源区块 -->
   <section class="section" id="taoyuan">
     <div class="wrap">
       <h2>桃源数值逆向拆解</h2>
-      <p class="lead">《桃源深处有人家》是一款国风模拟经营手游。从 378 张真实订单与 3~21 级全程实测里，反推出定价、订单、成长、商业化四套公式。</p>
+      <p class="lead">《桃源深处有人家》是一款国风模拟经营手游。游戏不公布公式，只给你看得见的结果：一单给多少铜钱和经验、升级要多少经验、东西卖多少钱。我玩了一个新号，从 3 级到 21 级逐张截图登记了 378 张订单，反推出背后的四条公式，并把每条结论做成可以自己复算的表格。</p>
+
+      <ol class="steps glass">
+        <li>
+          <span class="step-n">01</span>
+          <h3>实测采集</h3>
+          <p>新号 3 到 21 级逐级截图：378 张订单、升级经验、96 种配方、抽卡公示。</p>
+        </li>
+        <li>
+          <span class="step-n">02</span>
+          <h3>公式反推</h3>
+          <p>把同类数字摆在一起找规律，写出候选公式，互相比较。</p>
+        </li>
+        <li>
+          <span class="step-n">03</span>
+          <h3>逐单验证</h3>
+          <p>378 张订单逐张回代公式验算，找异常、找反例。</p>
+        </li>
+        <li>
+          <span class="step-n">04</span>
+          <h3>出表成文</h3>
+          <p>16 张表加 7 章报告，每个结论配一条可以自己算的验算。</p>
+        </li>
+      </ol>
 
       <div class="bento">
         <article class="card glass flow spot findings">
@@ -207,64 +262,154 @@
       </div>
 
       <blockquote class="quote">模型可以带着悬案工作，但不能假装它不存在。</blockquote>
+
+      <div class="terms">
+        <div class="term glass spot">
+          <h3>时间锚</h3>
+          <p>这个游戏里，东西该卖多少钱，最后都能追到“花了多少时间”。时间是它真正的定价货币。</p>
+        </div>
+        <div class="term glass spot">
+          <h3>毛利 = 时间费</h3>
+          <p>作坊产物售价 = 原料成本 + 按加工耗时算的加工费。耗时越长，加工费越高。</p>
+        </div>
+        <div class="term glass spot">
+          <h3>订单公式</h3>
+          <p>订单报酬 = 加工品售价×3.5 + 作物数量×17.5，再乘一个随等级变化的系数。</p>
+        </div>
+        <div class="term glass spot">
+          <h3>三种检验</h3>
+          <p>MILP（整数规划求价格区间）、夹逼（多单联立缩小范围）、CV（波动系数看是否失衡）。</p>
+        </div>
+        <div class="term glass spot">
+          <h3>8 元空洞</h3>
+          <p>2 到 120 分钟按对数定价到 7 元封顶，240 分钟直接跳到 9 元，8 元那一档没有作物。它正好落在“在线等不完、过夜又浪费”的时间缝里，也是留给以后新作物的位置。</p>
+        </div>
+      </div>
+
+      <p class="example"><b>举个例子：</b>小麦 2 分钟成熟，定价 1 元；小麦×2 磨成面粉要 5 分钟，加工费 4 元、成本 2 元，面粉定价 6 元。一单订单里，面粉按 6×3.5 计入，作物按 17.5×数量 计入，再乘等级系数，四舍五入到十位，就是这单的报酬。</p>
     </div>
   </section>
 
-  <!-- 归园记区块 -->
-  <section class="section" id="guiyuanji">
+  <!-- 归园记 · 可玩 Demo -->
+  <section class="section" id="game">
     <div class="wrap">
-      <h2>归园记数值体系与可玩 Demo</h2>
-      <p class="lead">《归园记》是一款 Godot 4 像素模拟经营手游。31 张数值表是唯一事实源，游戏运行时直接读表，15 套自动化测试与 656 项表与代码对照全部一致。</p>
+      <h2>归园记 · 可玩 Demo</h2>
+      <p class="lead">《归园记》是一款 Godot 4 像素模拟经营手游：种田、加工、做饭、交订单、摆摊、抽卡、天赋、成就和主线任务都做成了能玩的。下面五张是游戏内截图，点任意一张可以放大查看。</p>
 
-      <div class="gy-grid">
-        <div class="shots">
-          <div class="shot glass spot">
-            <img src="assets/shots/gacha.png" width="720" height="1280" loading="lazy" alt="归园记游戏内抽卡界面截图，面板上写有抽卡概率公示：白 60%、蓝 29%、紫 9%、橙 2%">
+      <div class="gallery">
+        <figure class="shot glass spot">
+          <button type="button" class="shot-btn" aria-label="放大查看：主菜单">
+            <img src="assets/shots/menu.png" width="720" height="1280" loading="lazy" alt="归园记主菜单界面截图：像素风山脚农田背景，按钮有开始游戏、设置、制作名单、退出">
+          </button>
+          <figcaption>主菜单</figcaption>
+        </figure>
+        <figure class="shot glass spot">
+          <button type="button" class="shot-btn" aria-label="放大查看：农场主界面">
+            <img src="assets/shots/farm.png" width="720" height="1280" loading="lazy" alt="归园记农场主界面截图：等距像素农田、刚建好的石磨、顶部铜钱体力等级条与底部功能按钮">
+          </button>
+          <figcaption>农场主界面</figcaption>
+        </figure>
+        <figure class="shot glass spot">
+          <button type="button" class="shot-btn" aria-label="放大查看：作坊生产界面">
+            <img src="assets/shots/workshop.png" width="720" height="1280" loading="lazy" alt="归园记石磨作坊生产界面截图：面粉配方、原料小麦、耗时 5 分钟、市价 15 铜、开始制作按钮与生产队列槽位">
+          </button>
+          <figcaption>作坊生产界面</figcaption>
+        </figure>
+        <figure class="shot glass spot">
+          <button type="button" class="shot-btn" aria-label="放大查看：抽卡界面">
+            <img src="assets/shots/gacha.png" width="720" height="1280" loading="lazy" alt="归园记抽卡界面截图：面板上写有抽卡概率公示，白 60%、蓝 29%、紫 9%、橙 2%">
+          </button>
+          <figcaption>抽卡 · 概率公示</figcaption>
+        </figure>
+        <figure class="shot glass spot">
+          <button type="button" class="shot-btn" aria-label="放大查看：订单界面">
+            <img src="assets/shots/quest.png" width="720" height="1280" loading="lazy" alt="归园记订单与主线任务界面截图：显示主线任务目标、奖励与普通订单列表">
+          </button>
+          <figcaption>订单 · 主线任务</figcaption>
+        </figure>
+      </div>
+
+      <div class="game-row">
+        <article class="card glass spot">
+          <h3>游戏里有什么</h3>
+          <ul class="chips">
+            <li>种植</li>
+            <li>加工（24 座建筑）</li>
+            <li>厨房（33 道菜）</li>
+            <li>订单</li>
+            <li>驿站</li>
+            <li>市场摆摊</li>
+            <li>采集 · 钓鱼 · 探索</li>
+            <li>抽卡 · 概率公示</li>
+            <li>天赋 · 160 层</li>
+            <li>成就 · 32 项</li>
+            <li>主线 · 290 个任务</li>
+          </ul>
+          <p class="gy-desc">装上就能玩：Android 测试包 109 MB，雷电模拟器 x86_64 可跑。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/xuehai3-cyber/numerical-design-portfolio/releases/download/v1.0.0/guiyuanji-debug.apk">下载 Android 测试包</a>
           </div>
-          <div class="shot glass spot">
-            <img src="assets/shots/quest.png" width="720" height="1280" loading="lazy" alt="归园记游戏内订单与主线任务界面截图，显示主线任务目标与奖励">
+        </article>
+        <article class="card glass spot">
+          <h3>游戏背后</h3>
+          <div class="stat-grid stat-grid--two">
+            <div><b class="big-num">15</b><span>套自动化测试</span></div>
+            <div><b class="big-num">656</b><span>项表与代码对照一致</span></div>
+            <div><b class="big-num">31</b><span>张数值表驱动</span></div>
+            <div><b class="big-num">290</b><span>个主线任务</span></div>
           </div>
-        </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <div class="gy-cards">
-          <article class="card glass spot">
-            <div class="file-head">
-              <h3>归园记数值表 v0.8</h3>
-              <span class="badge">XLSX</span>
-            </div>
-            <p class="gy-desc">31 张表：经济循环、订单规则、市场贸易、天赋系统、成长解锁、采集钓鱼、探索、成就与主线。</p>
-            <ul class="chips">
-              <li>订单规则</li><li>市场贸易</li><li>天赋系统</li><li>成长解锁</li><li>采集钓鱼</li><li>探索</li><li>成就</li><li>主线任务</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载数值表</a>
-            </div>
-          </article>
+  <!-- 归园记 · 数值表与 GDD -->
+  <section class="section" id="design">
+    <div class="wrap">
+      <h2>归园记 · 数值表与 GDD</h2>
+      <p class="lead">游戏里每个数字的出处都在这里：31 张数值表定义经济循环、订单、市场、天赋、成长、探索、成就等全部规则；GDD 写明玩法框架与设计理由。</p>
 
-          <article class="card glass spot">
-            <div class="file-head">
-              <h3>玩法框架与数值体系 GDD v0.6.9</h3>
-              <span class="badge">DOCX</span>
-            </div>
-            <p class="gy-desc">设计首页、核心机制、经济循环与成长节奏的完整设计文档。</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 GDD 文档</a>
-              <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 GDD PDF</a>
-            </div>
-          </article>
+      <div class="design-grid">
+        <article class="card glass flow spot">
+          <div class="file-head">
+            <h3>归园记数值表 v0.8</h3>
+            <span class="badge">XLSX</span>
+          </div>
+          <p class="gy-desc">31 张表：从经济循环总表到行商，一张表管一个系统。</p>
+          <ul class="chips">
+            <li>00 经济循环总表</li>
+            <li>01 参数与公式</li>
+            <li>02 作物表</li>
+            <li>03 加工产物表</li>
+            <li>04 菜品表</li>
+            <li>05 仓库系统</li>
+            <li>06 订单规则</li>
+            <li>07 市场贸易</li>
+            <li>08 天赋系统</li>
+            <li>12 成长解锁</li>
+            <li>13 采集钓鱼</li>
+            <li>14 探索表</li>
+            <li>16 娱乐值体系</li>
+            <li>18 成就系统</li>
+            <li>19 经验产出</li>
+            <li>21 行商</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="assets/files/guiyuanji-shuzhibiao-v0.8.xlsx" download="归园记-数值表-v0.8.xlsx">下载数值表</a>
+          </div>
+        </article>
 
-          <article class="card glass spot">
-            <div class="file-head">
-              <h3>可玩 Demo</h3>
-              <span class="badge">APK</span>
-            </div>
-            <p class="gy-desc">Godot 4.7 导出的安卓测试包，雷电模拟器可跑；含农场、订单、市场、抽卡、天赋、成就与主线。</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://github.com/xuehai3-cyber/numerical-design-portfolio/releases/download/v1.0.0/guiyuanji-debug.apk">下载 Android 测试包</a>
-            </div>
-            <p class="demo-note">Android · 109 MB · github release</p>
-          </article>
-        </div>
+        <article class="card glass flow spot">
+          <div class="file-head">
+            <h3>玩法框架与数值体系 GDD v0.6.9</h3>
+            <span class="badge">DOCX · PDF</span>
+          </div>
+          <p class="gy-desc">设计文档：玩法框架、核心机制、经济循环与成长节奏。解释数值表里的每个数字为什么这么定。</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="assets/files/guiyuanji-gdd-v0.6.9.docx" download="归园记-GDD-v0.6.9.docx">下载 GDD 文档</a>
+            <a class="btn" href="assets/files/guiyuanji-gdd-v0.6.9.pdf" download="归园记-GDD-v0.6.9.pdf">下载 GDD PDF</a>
+          </div>
+        </article>
       </div>
 
       <div class="stat-ribbon glass">
@@ -370,6 +515,11 @@
     <p><a href="https://github.com/xuehai3-cyber/numerical-design-portfolio" target="_blank" rel="noopener">查看 GitHub 仓库</a></p>
   </div>
 </footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="放大查看截图">
+  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭放大图">关闭</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
 
 </body>
 </html>
