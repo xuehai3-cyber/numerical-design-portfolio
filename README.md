@@ -1,6 +1,6 @@
 # 数值策划作品集（numerical-design-portfolio）
 
-> 游戏数值策划求职作品集：一个商业手游的数值逆向拆解，一套从 0 到 1 的完整数值体系与可玩 Demo。
+> 游戏数值策划求职作品集：一个商业手游的数值逆向拆解，一套从 0 到 1 的完整数值体系与黑盒测试版。
 
 **在线主页**：https://xuehai3-cyber.github.io/numerical-design-portfolio/
 
@@ -9,7 +9,7 @@
 | 作品 | 内容 | 文件 |
 |------|------|------|
 | 桃源深处有人家 · 数值逆向拆解 | 16 张数值拆解表 + 7 章拆解报告 | `docs/assets/files/taoyuan-shuzhi-chaijie.xlsx`、`taoyuan-report.md` |
-| 归园记 · 数值体系与可玩 Demo | 31 张数值表 + GDD v0.6.9 + Android 测试包 | `docs/assets/files/`、GitHub Release |
+| 归园记 · 数值体系与黑盒测试版 | 31 张数值表 + GDD v0.6.9 + Android 测试包 | `docs/assets/files/`、GitHub Release |
 
 ## 目录
 
